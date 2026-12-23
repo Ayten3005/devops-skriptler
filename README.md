@@ -4,3 +4,4 @@ cd devops-skriptler
 ./vaxt.sh
 EOF 
 
+- Yoxlanıldı: nqulamova
