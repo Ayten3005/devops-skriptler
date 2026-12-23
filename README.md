@@ -1,5 +1,4 @@
-# Şirkətin DevOps alətləri
-- vaxt.sh
-Merge branch 'disk'
+<<<<<<< HEAD
+# Şirkətin DevOps alətləri -Server yoxlama skriptləri
  
 
